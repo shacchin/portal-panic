@@ -2,7 +2,7 @@
 
 [Game Off 2026](https://itch.io/jam/game-off-2026)（テーマ: SHIFT）の参加作品。次元ポータルで車のタイミングをずらし、交通事故を起こしてスコアを稼ぐトップビューのゲーム。
 
-リポジトリと Unity プロジェクトの名前は `GameOff2026` のまま。
+GitHub リポジトリは `shacchin/portal-panic`。ローカルの Unity プロジェクト名（フォルダ名）は `GameOff2026` のまま。
 
 ## 環境
 
