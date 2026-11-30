@@ -46,9 +46,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   titleBgm: {fileID: 8300000, guid: fe18fb2ee94224d43a2c01fa1374e243, type: 3}
   gameBgm: {fileID: 8300000, guid: f44c4a9a05b8411489ab7f9f26ae642f, type: 3}
-  bgmVolume: 0.3
+  bgmVolume: 0.5
   bgmFadeOutDuration: 0.5
-  seVolume: 0.4
+  seVolume: 0.65
   seVoiceCount: 8
   crash:
     clip: {fileID: 8300000, guid: d876d388fb2c8f44e898e19033cb59ea, type: 3}
